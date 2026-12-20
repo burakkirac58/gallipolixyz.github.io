@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:07:33.667234+00:00",
+  "updatedAt": "2026-12-20T08:24:38.944706+00:00",
   "articles": [
     {
       "title": "Nitrokey is now FIDO Level 2 certified",
@@ -444,19 +444,19 @@
   },
   "sourceStatus": {
     "bleepingcomputer": {
-      "lastSuccessAt": "2026-12-20T01:07:33.667234+00:00",
+      "lastSuccessAt": "2026-12-20T08:24:38.944706+00:00",
       "ok": true
     },
     "trailofbits": {
-      "lastSuccessAt": "2026-12-20T01:07:33.667234+00:00",
+      "lastSuccessAt": "2026-12-20T08:24:38.944706+00:00",
       "ok": true
     },
     "ncsc": {
-      "lastSuccessAt": "2026-12-20T01:07:33.667234+00:00",
+      "lastSuccessAt": "2026-12-20T08:24:38.944706+00:00",
       "ok": true
     },
     "lobsters": {
-      "lastSuccessAt": "2026-12-20T01:07:33.667234+00:00",
+      "lastSuccessAt": "2026-12-20T08:24:38.944706+00:00",
       "ok": true
     }
   }
