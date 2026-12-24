@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-24T11:57:48.703833+00:00",
+  "updatedAt": "2026-12-24T17:21:20.074962+00:00",
   "articles": [
     {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "publishedAt": "2026-12-24T10:50:25+00:00"
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "publishedAt": "2026-12-24T14:00:43+00:00"
     },
     {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "publishedAt": "2026-12-24T09:49:51+00:00"
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "publishedAt": "2026-12-24T13:02:50+00:00"
     },
     {
       "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
@@ -162,6 +162,16 @@
     ],
     "bleepingcomputer": [
       {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "publishedAt": "2026-12-24T14:00:43+00:00"
+      },
+      {
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "publishedAt": "2026-12-24T13:02:50+00:00"
+      },
+      {
         "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
         "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
         "publishedAt": "2026-12-24T10:50:25+00:00"
@@ -225,11 +235,6 @@
         "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
         "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
         "publishedAt": "2026-12-22T21:25:12+00:00"
-      },
-      {
-        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-        "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-        "publishedAt": "2026-12-22T16:32:08+00:00"
       }
     ],
     "trailofbits": [
@@ -439,19 +444,19 @@
   },
   "sourceStatus": {
     "bleepingcomputer": {
-      "lastSuccessAt": "2026-12-24T11:57:48.703833+00:00",
+      "lastSuccessAt": "2026-12-24T17:21:20.074962+00:00",
       "ok": true
     },
     "trailofbits": {
-      "lastSuccessAt": "2026-12-24T11:57:48.703833+00:00",
+      "lastSuccessAt": "2026-12-24T17:21:20.074962+00:00",
       "ok": true
     },
     "ncsc": {
-      "lastSuccessAt": "2026-12-24T11:57:48.703833+00:00",
+      "lastSuccessAt": "2026-12-24T17:21:20.074962+00:00",
       "ok": true
     },
     "lobsters": {
-      "lastSuccessAt": "2026-12-24T11:57:48.703833+00:00",
+      "lastSuccessAt": "2026-12-24T17:21:20.074962+00:00",
       "ok": true
     }
   }
